@@ -1,0 +1,26 @@
+flowchart TB
+    A1["📷 Calibrated camera<br/>RGB (or RGB-D / multi-view)"]
+    A2["📐 CAD assembly<br/>mesh + part tree, nominal dims, tolerances"]
+
+    B1["<b>1. Assembly pose</b><br/>keypoints + PnP/RANSAC or render-and-compare,<br/>refined on edges (ECC / ICP) → 6-DoF pose in mm"]
+    C1["<b>2. Render CAD at that pose</b><br/>part-ID mask · depth · visibility<br/>(what the camera <i>should</i> see)"]
+
+    D1["<b>3a. Presence</b><br/>PS1 module →<br/>segmentation model trained<br/>on synthetic renders"]
+    D2["<b>3b. Location</b><br/>local per-part refinement<br/>→ Δx, Δy, Δz, Δθ in mm<br/>(pixel offset × depth / focal)"]
+    D3["<b>3c. Dimensions</b><br/>sub-pixel edge fitting<br/>(circle, hex, line) → mm<br/>vs CAD nominal"]
+
+    E1["<b>4. Decide</b><br/>compare to tolerance (GD&T)<br/>PASS / FAIL per part + uncertainty"]
+    E2["<b>5. Report</b><br/>overlay UI · JSON / DB · MES"]
+
+    F1[("Synthetic data<br/>BlenderProc / Unreal<br/>domain randomisation")]
+    F2[("Human review<br/>→ active learning")]
+
+    A1 --> B1
+    A2 --> B1
+    B1 --> C1
+    C1 --> D1 & D2 & D3
+    D1 & D2 & D3 --> E1 --> E2
+    A2 -.-> F1
+    F1 -. trains .-> D1
+    E2 -. low-confidence cases .-> F2
+    F2 -. new labels .-> D1

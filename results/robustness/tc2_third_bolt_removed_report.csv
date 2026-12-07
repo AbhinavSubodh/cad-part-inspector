@@ -1,0 +1,33 @@
+label_no,stencil,name,kind,status,score,confidence,reason,visible_px,texture,outline_snr,outline_coverage,reference
+,1,Side cover 2,cover,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+1,2,Side cover-1,cover,PRESENT,1.0,high,"matches a present cover (outline strength 100%, outline continuity 100%, surface detail 43%; CAD-predicted).",543868,0.81,51.97,0.96,CAD-predicted
+,3,Large_washer-2,large washer,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+,4,Large_washer-3,large washer,NOT_VISIBLE,,-,Hidden in this camera view (only 40 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,5,Large_washer-4,large washer,NOT_VISIBLE,,-,Hidden in this camera view (only 37 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,6,Large_washer-5,large washer,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+,7,Large_washer-1,large washer,NOT_VISIBLE,,-,Hidden in this camera view (only 58 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,8,Small_Washer_2,small washer,NOT_VISIBLE,,-,Hidden in this camera view (only 1513 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,9,Small_Washer_1,small washer,NOT_VISIBLE,,-,Hidden in this camera view (only 1000 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,10,Nuts_M10_5,nut,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+,11,Nuts_M10_4,nut,NOT_VISIBLE,,-,Hidden in this camera view (only 24 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,12,Nuts_M10_3,nut,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+,13,Nuts_M10_2,nut,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+,14,Nuts_M10_1,nut,NOT_VISIBLE,,-,Hidden in this camera view (only 60 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+2,15,Bolts_M10_5,bolt,PRESENT,1.0,high,"matches a present bolt (outline strength 100%, outline continuity 100%, surface detail 40%; CAD-predicted).",4079,13.46,77.19,1.0,CAD-predicted
+,16,Bolts_M10_4,bolt,NOT_VISIBLE,,-,Hidden in this camera view (only 1746 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,17,Bolts_M10_3,bolt,NOT_VISIBLE,,-,Hidden in this camera view (only 787 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,18,Bolts_M10_2,bolt,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+3,19,Bolts_M10_1,bolt,PRESENT,1.0,high,"matches a present bolt (outline strength 100%, outline continuity 100%, surface detail 100%; CAD-predicted).",4710,30.85,21.66,1.0,CAD-predicted
+,20,Nuts_M8_6,nut,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+,21,Nuts_M8_5,nut,NOT_VISIBLE,,-,Hidden in this camera view (only 66 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,22,Nuts_M8_4,nut,NOT_VISIBLE,,-,Hidden in this camera view (only 122 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,23,Nuts_M8_3,nut,NOT_VISIBLE,,-,Hidden in this camera view (only 129 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,24,Nuts_M8_2,nut,NOT_VISIBLE,,-,Hidden in this camera view (only 2267 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,25,Nuts_M8_1,nut,NOT_VISIBLE,,-,Hidden in this camera view (only 30 px of anti-aliasing noise in the CAD mask); cannot be verified from this photo.,0,,,,
+,26,Bolts_M8_6,bolt,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+,27,Bolts_M8_5,bolt,NOT_VISIBLE,,-,Hidden in this camera view (no pixels in the CAD mask); cannot be verified from this photo.,0,,,,
+4,28,Bolts_M8_4,bolt,ABSENT,0.166,high,outline strength is only 8% of what a present bolt shows (4 'bolt' siblings).,11893,8.21,1.58,0.23,4 'bolt' siblings
+5,29,Bolts_M8_3,bolt,PRESENT,1.0,high,"matches a present bolt (outline strength 100%, outline continuity 100%; 4 'bolt' siblings).",11573,20.35,24.34,1.0,4 'bolt' siblings
+6,30,Bolts_M8_2,bolt,ABSENT,0.586,low,outline strength is only 36% of what a present bolt shows (4 'bolt' siblings).,12166,10.38,7.09,0.75,4 'bolt' siblings
+7,31,Bolts_M8_1,bolt,ABSENT,0.571,low,outline strength is only 42% of what a present bolt shows (4 'bolt' siblings).,12331,12.71,8.2,0.67,4 'bolt' siblings
+,32,Box,box,PRESENT,,high,Main body of the assembly; the photo registered onto its CAD outline.,1683401,,,,
